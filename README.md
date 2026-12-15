@@ -50,11 +50,10 @@ and the previous admin was gone. The ask from the engineering lead: "Tell me wha
 4. I review the inventory, the runbook and the findings, and commit them.
 
 ## What I learned
-- [one thing about directing AI agents]
-- [one thing about reviewing an agent's plan and checking its findings]
-- [one thing about legacy servers, runbooks or incident response]
-
+- An agent's output is only as good as the direction it gets. A broad request like "assess this infrastructure" leaves it to decide what matters, so it helps to spell out the scope, what it may and may not touch, and what the finished result should look like. Setting limits up front, such as read-only access during an assessment, lets the agent investigate without risking changes to the environment.
+- Reviewing the plan before the agent acts is the cheapest point to catch a wrong assumption or a missed system. Its findings also need checking, because an agent can state something confidently that the evidence doesn't support. I now treat each finding as a claim to verify against the actual configuration, logs or console output before I report it or act on it.
+- Legacy servers often carry undocumented dependencies and manual fixes that only one or two people remember. A runbook turns that knowledge into steps anyone on call can follow, which matters most during an incident, when there is little time to investigate from scratch. It also has to be kept current, since an outdated runbook can send a responder in the wrong direction.
 ---
-[Your name] · [your LinkedIn link] · [your Medium article link]
+Dominick DeQuarto · [your LinkedIn link] · [your Medium article link]
 
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).
