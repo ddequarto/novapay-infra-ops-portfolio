@@ -54,6 +54,6 @@ and the previous admin was gone. The ask from the engineering lead: "Tell me wha
 - Reviewing the plan before the agent acts is the cheapest point to catch a wrong assumption or a missed system. Its findings also need checking, because an agent can state something confidently that the evidence doesn't support. I now treat each finding as a claim to verify against the actual configuration, logs or console output before I report it or act on it.
 - Legacy servers often carry undocumented dependencies and manual fixes that only one or two people remember. A runbook turns that knowledge into steps anyone on call can follow, which matters most during an incident, when there is little time to investigate from scratch. It also has to be kept current, since an outdated runbook can send a responder in the wrong direction.
 ---
-Dominick DeQuarto · [your LinkedIn link] · [your Medium article link]
+Dominick DeQuarto · https://www.linkedin.com/in/dominick-dequarto/ · https://medium.com/@ddequarto/an-ai-agent-driven-infrastructure-assessment-on-aws-for-fintech-5affcbdc5fc7
 
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).
